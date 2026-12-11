@@ -2,16 +2,16 @@
 
 ## Project Goal
 
-本 Repository 用於：
+This repository is intended to:
 
-- 研究 UGREEN Hackathon 2026
-- 分析官方規則
-- 研究 UGREEN NAS / UGOS / AI Skill 技術能力
-- 研究相關 AI Agent / NAS / Edge AI Hackathon
-- 建立候選題目
-- 評估候選題目的使用者價值、創新性、技術品質及 NAS Integration
-- 最終由 User 決定正式參賽題目
-- 正式題目核准後才進入開發
+- Research UGREEN Hackathon 2026.
+- Analyze the official competition rules.
+- Investigate the technical capabilities of UGREEN NAS, UGOS, and AI Skills.
+- Research related AI agent, NAS, and edge AI hackathons.
+- Develop candidate project ideas.
+- Evaluate candidate ideas for user value, innovation, technical quality, and NAS integration.
+- Leave the final competition project selection to the user.
+- Begin development only after the final project idea is approved.
 
 ## Collaboration Model
 
@@ -25,58 +25,58 @@ User
 → User
 ```
 
-- ChatGPT 將研究/開發需求寫成 GitHub Issue（或由 User 轉交）。
-- Claude Code 執行後，更新 `docs/`、在 `collaboration/cc-reports/` 新增報告，並 commit + push。
-- ChatGPT 讀取 GitHub 上的 cc-report 與文件進行審查，審查意見可存入 `collaboration/chatgpt-reviews/`。
-- User 依據審查結果做決策，決策記錄於 `docs/06_DECISION_LOG.md`。
+- ChatGPT records research and development requirements as GitHub issues (or the user relays them).
+- Claude Code executes the tasks, updates `docs/`, adds reports to `collaboration/cc-reports/`, and commits and pushes its changes.
+- ChatGPT reviews the reports and documents on GitHub. Review feedback may be stored in `collaboration/chatgpt-reviews/`.
+- The user makes decisions based on the reviews. Decisions are recorded in `docs/06_DECISION_LOG.md`.
 
 ## Authority
 
 | Role | Responsibility |
 |---|---|
-| **User** | 最終決策。 |
-| **ChatGPT** | 研究規劃、需求分析、研究審查、提出下一輪需求。 |
-| **Claude Code** | 研究、查證、技術分析、實作、測試、GitHub 更新。 |
-| **GitHub** | Single Source of Truth。 |
+| **User** | Final decision-making. |
+| **ChatGPT** | Research planning, requirements analysis, research review, and proposing requirements for the next round. |
+| **Claude Code** | Research, verification, technical analysis, implementation, testing, and GitHub updates. |
+| **GitHub** | Single source of truth. |
 
 ## Repository Structure
 
 ```
-README.md                 專案說明
-CLAUDE.md                 Claude Code 工作規則（必讀）
+README.md                 Project overview
+CLAUDE.md                 Claude Code working rules (required reading)
 docs/
-  00_PROJECT_STATUS.md    目前進度
-  01_COMPETITION_RULES.md 官方規則
-  02_RESEARCH_PLAN.md     研究 Backlog（R01–R06）
+  00_PROJECT_STATUS.md    Current progress
+  01_COMPETITION_RULES.md Official rules
+  02_RESEARCH_PLAN.md     Research backlog (R01–R06)
   03_TECHNICAL_FEASIBILITY.md
   04_COMPETITOR_ANALYSIS.md
   05_IDEA_EVALUATION.md
-  06_DECISION_LOG.md      User 決策紀錄
-research/                 原始研究資料與筆記
+  06_DECISION_LOG.md      User decision log
+research/                 Original research materials and notes
 collaboration/
-  cc-reports/             Claude Code 每個任務的結構化報告
-  chatgpt-reviews/        ChatGPT 審查意見
-  sessions/               （保留）經 sanitization 的 session 紀錄
-skills/                   Skill 相關（題目核准後才正式開發）
-tests/                    測試 / POC 驗證
-submissions/              參賽提交物（題目核准後才使用）
+  cc-reports/             Structured Claude Code reports for each task
+  chatgpt-reviews/        ChatGPT review feedback
+  sessions/               Reserved for sanitized session records
+skills/                   Skills (formal development after project approval)
+tests/                    Testing and proof-of-concept validation
+submissions/              Competition deliverables (used after project approval)
 ```
 
 ## Current Phase
 
-**Phase 0：Project Collaboration Infrastructure Setup**
+**Phase 0: Project Collaboration Infrastructure Setup**
 
-Codex tooling: [Session 匯出](docs/CODEX_LOGGING_GUIDE.md)、[Usage](docs/CODEX_USAGE_GUIDE.md)、[Context / 協作](docs/CODEX_CONTEXT_GUIDE.md)。Codex 開發與測試，Claude Code Review / 驗收；使用者保留最終決策權。
+Codex tooling: [Session export](docs/CODEX_LOGGING_GUIDE.md), [Usage](docs/CODEX_USAGE_GUIDE.md), and [Context and collaboration](docs/CODEX_CONTEXT_GUIDE.md). Codex handles development and testing; Claude Code handles review and acceptance. The user retains final decision-making authority.
 
-Task 收尾：`./scripts/finalize.ps1 <TaskId> "<commit message>"`；詳見 [Finalize Workflow](docs/CODEX_FINALIZE_GUIDE.md)。ChatGPT 入口：[PROJECT_STATUS](docs/00_PROJECT_STATUS.md)、[Codex reports](collaboration/codex-reports/)、[Decision Log](docs/06_DECISION_LOG.md)。
+Task finalization: `./scripts/finalize.ps1 <TaskId> "<commit message>"`; see the [Finalize Workflow](docs/CODEX_FINALIZE_GUIDE.md). ChatGPT entry points: [PROJECT_STATUS](docs/00_PROJECT_STATUS.md), [Codex reports](collaboration/codex-reports/), and [Decision Log](docs/06_DECISION_LOG.md).
 
-收尾會顯示真實 quota / token [Usage Footer](docs/CODEX_USAGE_GUIDE.md)，並送出 [Windows 通知與系統音效](docs/CODEX_NOTIFICATION_GUIDE.md)。無法確認的 quota 顯示 UNKNOWN；沒有常駐程序。
+Finalization displays actual quota and token usage in the [Usage Footer](docs/CODEX_USAGE_GUIDE.md) and sends a [Windows notification and system sound](docs/CODEX_NOTIFICATION_GUIDE.md). Unverified quota values are displayed as UNKNOWN. No persistent process is required.
 
-AUTO-001：[有上限的 GitHub agent workflow](docs/AUTONOMOUS_DEVELOPMENT_GUIDE.md)。先用 `python scripts/agent-orchestrator.py --dry-run` 查看，正式 task 由 owner plan 授權；Codex 交接後必須經 Claude review 才能 DONE。
+AUTO-001: [Bounded GitHub agent workflow](docs/AUTONOMOUS_DEVELOPMENT_GUIDE.md). Preview it with `python scripts/agent-orchestrator.py --dry-run`. Production tasks require authorization through the owner's plan. After Codex hands off a task, Claude review is required before it can be marked DONE.
 
-尚未開始：
+Not yet started:
 
-- 正式競賽研究
-- 題目選擇
-- Skill 開發
-- Submission 開發
+- Formal competition research
+- Project idea selection
+- Skill development
+- Submission development

@@ -2,7 +2,7 @@
 
 Status: **Template — not yet researched (R04)**
 
-> 必須明確區分 UGREEN-specific evidence 與 cross-competition inference。
+> Clearly distinguish UGREEN-specific evidence from cross-competition inference.
 
 ## UGREEN Previous Events
 

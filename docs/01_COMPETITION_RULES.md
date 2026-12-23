@@ -2,7 +2,7 @@
 
 Status: **Template — not yet researched (R01)**
 
-> 本文件只填入經官方來源查證的資訊。每項資訊需標註 FACT / INFERENCE / ASSUMPTION / UNKNOWN 並引用 Source Log 編號。
+> Include only information verified against official sources. Label each item FACT / INFERENCE / ASSUMPTION / UNKNOWN and cite its Source Log entry.
 
 ## Official Sources
 

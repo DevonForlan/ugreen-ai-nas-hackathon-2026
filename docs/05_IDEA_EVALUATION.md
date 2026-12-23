@@ -2,11 +2,11 @@
 
 Status: **Template — no candidate ideas yet (R06 blocked by R01–R05)**
 
-> 本文件不放正式候選題目，直到 R01–R05 完成。最終題目由 User 決定（`CLAUDE.md` §2, §10）。
+> Do not include formal candidate ideas until R01–R05 are complete. The User decides the final topic (`CLAUDE.md` §2, §10).
 
 ## Evaluation Framework
 
-_TBD（評分標準待 R01 以官方來源確認）_
+_TBD (R01 must confirm scoring criteria against official sources)._
 
 ## Candidate Ideas
 

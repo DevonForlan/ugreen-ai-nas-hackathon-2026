@@ -160,7 +160,7 @@ Do not install Windows Service, Scheduled Task, Registry autorun, or global daem
 
 AUTO-004 latest-response mirrors must remain enabled.
 
-ChatGPT should be able to answer "目前進度？" from:
+ChatGPT should be able to answer "What is the current progress?" from:
 - collaboration/checkpoints/<task_id>/latest.json
 - collaboration/live-latest/codex.md
 - collaboration/live-latest/claude.md

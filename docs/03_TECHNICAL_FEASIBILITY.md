@@ -2,7 +2,7 @@
 
 Status: **Template — not yet researched (R02 / R03)**
 
-> 每項能力需標註 FACT / INFERENCE / ASSUMPTION / UNKNOWN 並附來源。POC 結果需標記 **POC / Research Only**。
+> Label each capability FACT / INFERENCE / ASSUMPTION / UNKNOWN and identify its source. Mark POC results **POC / Research Only**.
 
 ## UGOS Environment
 

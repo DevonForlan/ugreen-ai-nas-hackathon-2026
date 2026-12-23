@@ -1,6 +1,6 @@
 # Decision Log
 
-只有 User 明確核准的決策才可標記為 Approved。Claude Code 與 ChatGPT 可新增 `Proposed` 項目，但不得自行改為 `Approved`。
+Only decisions explicitly approved by the User may be marked Approved. Claude Code and ChatGPT may add `Proposed` entries but must not independently change them to `Approved`.
 
 ```
 Decision ID:

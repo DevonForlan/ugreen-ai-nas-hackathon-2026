@@ -6,7 +6,7 @@ Research date/access date: **2026-11-01, Asia/Taipei**. Task identifier for this
 
 **REVISE**
 
-**研究結論：發布前核對來源與改稿的工作是真的；「現有工具未充分解決、而且 NAS 版本能顯著改善」尚未證實。** 只推薦一個 Hero：**紀錄片改稿後、鎖片前的來源再核對**。這是下一個可被推翻的驗證對象，不是參賽主題核准或實作許可。
+**Research conclusion: source verification and revision before publication are real workflows; it remains unproven that existing tools inadequately address them and that a NAS-based version would materially improve them.** Recommend only one hero scenario: **source re-verification after documentary revisions and before picture lock**. This is the next falsifiable validation target, not approval of a competition topic or permission to implement.
 
 **FACT:** Documentary checking includes source-backed assertions, scripts and pictures [C01–C02]. Research-video producers document research, expert consultation and source sheets [C04]. Narrative-audio practitioners describe fact checking and repeated script/mix revisions [C07–C08]. Production storage cases show NAS is already used for retained media and collaboration [C03,C05–C06,C09]. **INFERENCE:** These facts establish the job and selected storage deployments separately; they do not establish their conjunction in one underserved customer.
 
